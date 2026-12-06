@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ATT AI SQL Studio — Axborot Tizimlari Muharriri</title>
+  <title>Akramova Sevinchbonu | ATT AI SQL Studio</title>
   <style>
     :root {
-      --bg-dark: #070b14;
-      --panel-bg: rgba(13, 21, 38, 0.78);
-      --panel-border: rgba(56, 189, 248, 0.25);
+      --bg-dark: #040711;
+      --panel-bg: rgba(11, 18, 34, 0.82);
+      --panel-border: rgba(56, 189, 248, 0.3);
       --accent-cyan: #38bdf8;
-      --accent-purple: #818cf8;
-      --accent-green: #34d399;
+      --accent-purple: #a855f7;
       --accent-pink: #f472b6;
-      --text-main: #f1f5f9;
+      --accent-green: #10b981;
+      --text-main: #f8fafc;
       --text-muted: #94a3b8;
     }
 
@@ -31,76 +31,90 @@
       overflow-x: hidden;
     }
 
-    /* Jonli harakatlanuvchi IT / Neyron tarmoq foni */
-    #techCanvas {
+    /* Kreativ Jonli Kiber-Fon */
+    #cyberCanvas {
       position: fixed;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
       z-index: -1;
-      background: radial-gradient(circle at 20% 20%, #0f1c36 0%, #070b14 65%, #04060c 100%);
+      background: radial-gradient(circle at 15% 15%, #111d3a 0%, #060a17 55%, #02040a 100%);
     }
 
-    /* Yuqori navigatsiya paneli */
+    /* Yuqori Mualliflik va Navigatsiya Paneli */
     .navbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 14px 28px;
-      background: rgba(10, 16, 30, 0.85);
-      backdrop-filter: blur(14px);
+      padding: 12px 26px;
+      background: rgba(8, 13, 26, 0.9);
+      backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--panel-border);
       position: sticky;
       top: 0;
-      z-index: 10;
+      z-index: 20;
       flex-wrap: wrap;
       gap: 12px;
+      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
     }
 
-    .brand {
+    .author-banner {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
     }
 
-    .brand-badge {
-      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
-      color: #050811;
-      font-weight: 800;
-      padding: 6px 12px;
-      border-radius: 8px;
+    .att-logo {
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple), var(--accent-pink));
+      color: #030712;
+      font-weight: 900;
+      padding: 8px 14px;
+      border-radius: 10px;
       font-size: 14px;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.8px;
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.45);
     }
 
-    .brand-title h1 {
+    .author-info h1 {
       font-size: 18px;
-      font-weight: 700;
-      background: linear-gradient(90deg, #fff, var(--accent-cyan));
+      font-weight: 800;
+      background: linear-gradient(90deg, #ffffff, #38bdf8, #f472b6);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
+      letter-spacing: 0.3px;
     }
 
-    .brand-title span {
+    .author-info p {
       font-size: 12px;
-      color: var(--text-muted);
+      color: #cbd5e1;
+      font-weight: 500;
     }
 
-    .nav-controls {
+    .author-tag {
+      background: rgba(244, 114, 182, 0.16);
+      border: 1px solid rgba(244, 114, 182, 0.45);
+      color: #fbcfe8;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 700;
+      margin-left: 8px;
+    }
+
+    .nav-actions {
       display: flex;
-      gap: 10px;
-      align-items: center;
+      gap: 8px;
       flex-wrap: wrap;
     }
 
     .btn {
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 8px;
       border: 1px solid var(--panel-border);
-      background: rgba(30, 41, 59, 0.7);
+      background: rgba(20, 30, 52, 0.8);
       color: var(--text-main);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.2s;
@@ -111,7 +125,7 @@
 
     .btn:hover {
       border-color: var(--accent-cyan);
-      background: rgba(56, 189, 248, 0.15);
+      background: rgba(56, 189, 248, 0.18);
       transform: translateY(-1px);
     }
 
@@ -119,27 +133,29 @@
       background: linear-gradient(135deg, #10b981, #059669);
       border: none;
       color: #fff;
-      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
-    }
-
-    .btn-run:hover {
-      background: linear-gradient(135deg, #34d399, #10b981);
+      box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
     }
 
     .btn-ai {
       background: linear-gradient(135deg, #6366f1, #a855f7);
       border: none;
       color: #fff;
-      box-shadow: 0 4px 14px rgba(139, 92, 246, 0.35);
+      box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
     }
 
-    /* Asosiy ishchi maydon (3 ustunli tizim) */
+    .btn-pink {
+      background: linear-gradient(135deg, #ec4899, #8b5cf6);
+      border: none;
+      color: #fff;
+    }
+
+    /* Asosiy 3 ustunli ishchi maydon */
     .workspace {
       display: grid;
-      grid-template-columns: 260px 1fr 340px;
-      gap: 18px;
-      padding: 20px 24px;
-      max-width: 1560px;
+      grid-template-columns: 280px 1fr 350px;
+      gap: 16px;
+      padding: 18px 22px;
+      max-width: 1620px;
       margin: 0 auto;
     }
 
@@ -148,8 +164,8 @@
       backdrop-filter: blur(16px);
       border: 1px solid var(--panel-border);
       border-radius: 14px;
-      padding: 16px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      padding: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
     }
 
     .card-header {
@@ -158,75 +174,189 @@
       align-items: center;
       margin-bottom: 12px;
       padding-bottom: 8px;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.15);
-      font-size: 14px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+      font-size: 13.5px;
       font-weight: 700;
       color: var(--accent-cyan);
     }
 
-    /* Chap panel: Jadvallar va Shablonlar */
-    .schema-list, .template-list {
+    /* Chap panel: Jadvallar va Qo'lda Kiritish */
+    .schema-list {
       list-style: none;
       display: flex;
       flex-direction: column;
       gap: 8px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
+      max-height: 220px;
+      overflow-y: auto;
     }
 
     .schema-item {
-      background: rgba(15, 23, 42, 0.7);
-      border: 1px solid rgba(56, 189, 248, 0.18);
-      padding: 10px 12px;
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      padding: 9px 11px;
       border-radius: 8px;
       font-size: 13px;
       cursor: pointer;
       transition: 0.2s;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }
 
-    .schema-item:hover {
+    .schema-item:hover, .schema-item.active-tbl {
       border-color: var(--accent-cyan);
-      background: rgba(56, 189, 248, 0.1);
+      background: rgba(56, 189, 248, 0.14);
     }
 
     .schema-cols {
       font-size: 11px;
       color: var(--text-muted);
-      margin-top: 4px;
+      margin-top: 3px;
       font-family: monospace;
     }
 
-    /* O'rta panel: SQL Kod Muharriri va Natija */
-    .editor-wrapper {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
+    /* Qo'lda ma'lumot va jadval yaratish formasi */
+    .manual-box {
+      background: rgba(7, 12, 24, 0.75);
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 14px;
     }
 
-    .toolbar {
+    .manual-box h4 {
+      font-size: 12.5px;
+      color: #e9d5ff;
+      margin-bottom: 8px;
+    }
+
+    .form-input {
+      width: 100%;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 7px;
+      padding: 8px 10px;
+      color: #fff;
+      font-size: 12.5px;
+      margin-bottom: 8px;
+      outline: none;
+    }
+
+    .form-input:focus {
+      border-color: var(--accent-pink);
+    }
+
+    /* O'rta panel: SQL Muharrir + Aqlli Autocomplete */
+    .editor-section {
       display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 10px;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .editor-container {
+      position: relative;
     }
 
     textarea#sqlEditor {
       width: 100%;
-      height: 190px;
-      background: rgba(5, 9, 18, 0.88);
-      border: 1px solid rgba(56, 189, 248, 0.3);
+      height: 195px;
+      background: rgba(4, 8, 18, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.35);
       border-radius: 10px;
       padding: 14px;
       color: #38bdf8;
       font-family: 'Consolas', 'Fira Code', monospace;
-      font-size: 14px;
-      line-height: 1.5;
+      font-size: 14.5px;
+      line-height: 1.55;
       resize: vertical;
       outline: none;
     }
 
     textarea#sqlEditor:focus {
       border-color: var(--accent-cyan);
-      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.22);
+    }
+
+    /* "Mana buni yozmoqchimisiz?" taklif oynasi */
+    .autocomplete-popup {
+      display: none;
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      left: 12px;
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid var(--accent-pink);
+      border-radius: 10px;
+      padding: 10px 12px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.65);
+      z-index: 15;
+    }
+
+    .ac-title {
+      font-size: 11.5px;
+      color: #fbcfe8;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .ac-suggestions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .ac-chip {
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #7dd3fc;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-family: monospace;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .ac-chip:hover, .ac-chip.first-chip {
+      background: var(--accent-cyan);
+      color: #040711;
+      font-weight: 700;
+    }
+
+    .ac-chip.memory-chip {
+      border-color: var(--accent-pink);
+      color: #f9a8d4;
+      background: rgba(244, 114, 182, 0.15);
+    }
+
+    .ac-chip.memory-chip:hover {
+      background: var(--accent-pink);
+      color: #040711;
+    }
+
+    /* Tezkor SQL kalit so'zlar paneli */
+    .keyword-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .kw-btn {
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      color: #a5f3fc;
+      padding: 4px 8px;
+      border-radius: 5px;
+      font-family: monospace;
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+
+    .kw-btn:hover {
+      border-color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.2);
     }
 
     /* Natija jadvali */
@@ -242,7 +372,7 @@
     }
 
     th {
-      background: rgba(56, 189, 248, 0.15);
+      background: rgba(56, 189, 248, 0.18);
       color: var(--accent-cyan);
       text-align: left;
       padding: 10px 12px;
@@ -253,90 +383,94 @@
 
     td {
       padding: 9px 12px;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
       color: #e2e8f0;
     }
 
     tr:hover td {
-      background: rgba(56, 189, 248, 0.06);
+      background: rgba(56, 189, 248, 0.08);
+    }
+
+    .del-row-btn {
+      background: rgba(239, 68, 68, 0.2);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      color: #fca5a5;
+      padding: 3px 8px;
+      border-radius: 5px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+
+    .del-row-btn:hover {
+      background: #ef4444;
+      color: #fff;
     }
 
     .status-bar {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12px;
-      color: var(--accent-green);
+      font-size: 12.5px;
+      color: #34d399;
       margin-bottom: 10px;
-      background: rgba(16, 185, 129, 0.1);
+      background: rgba(16, 185, 129, 0.12);
       padding: 8px 12px;
       border-radius: 8px;
-      border: 1px solid rgba(16, 185, 129, 0.25);
+      border: 1px solid rgba(16, 185, 129, 0.3);
     }
 
     .status-error {
-      color: #f87171;
-      background: rgba(239, 68, 68, 0.12);
-      border-color: rgba(239, 68, 68, 0.3);
+      color: #fca5a5;
+      background: rgba(239, 68, 68, 0.15);
+      border-color: rgba(239, 68, 68, 0.35);
     }
 
-    /* O'ng panel: Sun'iy Intellekt (AI) Yordamchi */
-    .ai-panel {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .ai-input-group {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .ai-input {
-      width: 100%;
-      background: rgba(8, 13, 26, 0.85);
-      border: 1px solid rgba(168, 85, 247, 0.35);
-      border-radius: 8px;
-      padding: 10px 12px;
-      color: #fff;
-      font-size: 13px;
-      outline: none;
-    }
-
-    .ai-response {
-      background: rgba(15, 23, 42, 0.78);
-      border: 1px solid rgba(129, 140, 248, 0.25);
+    /* O'ng panel: Kuchaytirilgan AI Ustoz */
+    .ai-chat-history {
+      background: rgba(6, 10, 22, 0.85);
+      border: 1px solid rgba(168, 85, 247, 0.3);
       border-radius: 10px;
       padding: 12px;
-      font-size: 13px;
-      line-height: 1.55;
-      color: #e2e8f0;
-      min-height: 150px;
-      max-height: 310px;
+      height: 330px;
       overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 13px;
+      line-height: 1.5;
     }
 
-    .ai-code-snippet {
-      background: #050811;
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 8px 10px;
+    .ai-msg {
+      padding: 9px 12px;
+      border-radius: 10px;
+      max-width: 95%;
+    }
+
+    .ai-msg.bot {
+      background: rgba(30, 41, 59, 0.85);
+      border-left: 3px solid var(--accent-purple);
+      color: #e2e8f0;
+      align-self: flex-start;
+    }
+
+    .ai-msg.user {
+      background: rgba(56, 189, 248, 0.18);
+      border-right: 3px solid var(--accent-cyan);
+      color: #fff;
+      align-self: flex-end;
+    }
+
+    .ai-code {
+      background: #02040a;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 8px;
       border-radius: 6px;
       font-family: monospace;
       color: #34d399;
-      margin: 8px 0;
+      margin: 6px 0;
       font-size: 12px;
       white-space: pre-wrap;
     }
 
-    .api-key-box {
-      margin-top: 8px;
-      padding-top: 10px;
-      border-top: 1px dashed rgba(148, 163, 184, 0.25);
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    @media (max-width: 1150px) {
+    @media (max-width: 1180px) {
       .workspace {
         grid-template-columns: 1fr;
       }
@@ -345,169 +479,221 @@
 </head>
 <body>
 
-  <canvas id="techCanvas"></canvas>
+  <canvas id="cyberCanvas"></canvas>
 
+  <!-- Yuqori mualliflik paneli -->
   <header class="navbar">
-    <div class="brand">
-      <div class="brand-badge">ATT // SQL-AI</div>
-      <div class="brand-title">
-        <h1>AI SQL Studio & Sandbox</h1>
-        <span>Axborot tizimlari va texnologiyalari — Interaktiv Ma'lumotlar Bazasi Muharriri</span>
+    <div class="author-banner">
+      <div class="att-logo">ATT // SQL-AI</div>
+      <div class="author-info">
+        <h1>Akramova Sevinchbonu <span class="author-tag">ATT Yo'nalishi</span></h1>
+        <p>Axborot tizimlari va texnologiyalari — Aqlli MySQL & Sun'iy Intellekt Muharriri</p>
       </div>
     </div>
-    <div class="nav-controls">
-      <button class="btn" onclick="toggleAnimation()" id="animBtn">⚡ Jonli fon: YOQILGAN</button>
-      <button class="btn" onclick="syncNetlifyDB()">☁️ TiDB Bazani Ko'rish</button>
-      <button class="btn btn-run" onclick="runSQL()">▶ Kodni Ishga Tushirish (Run)</button>
+    <div class="nav-actions">
+      <button class="btn" onclick="toggleCyberBg()" id="bgToggleBtn">⚡ Kiber-fon: YUQORI</button>
+      <button class="btn" onclick="syncNetlifyDB()">☁️ TiDB Bazani Yuklash</button>
+      <button class="btn btn-run" onclick="runSQL()">▶ Kodni Ishga Tushirish</button>
     </div>
   </header>
 
   <main class="workspace">
-    <!-- Chap panel: Bazadagi jadvallar va tezkor shablonlar -->
+    <!-- CHAP USTUN: Jadvallar + Qo'lda jadval va ro'yxat kiritish -->
     <aside class="card">
       <div class="card-header">
-        <span>🗄️ Lokal Jadvallar (Cheklovsiz)</span>
+        <span>🗄️ Bazadagi Jadvallar</span>
+        <span style="font-size:11px; color:var(--text-muted);" id="tblCount"></span>
       </div>
       <ul class="schema-list" id="schemaList"></ul>
 
-      <div class="card-header">
-        <span>⚡ Tezkor SQL Shablonlar</span>
+      <!-- 1. Qo'lda yangi jadval yaratish -->
+      <div class="manual-box">
+        <h4>➕ Yangi Jadval Yaratish</h4>
+        <input type="text" id="newTblName" class="form-input" placeholder="Jadval nomi (masalan: guruhdoshlar)">
+        <input type="text" id="newTblCols" class="form-input" placeholder="Ustunlar (vergul bilan: ism, telefon, ball)">
+        <button class="btn btn-pink" style="width:100%; justify-content:center;" onclick="createTableManual()">Jadval Yaratish</button>
       </div>
-      <ul class="template-list">
-        <li class="schema-item" onclick="setQuery('SELECT * FROM talabalar ORDER BY ball DESC;')">
-          <strong>1. Eng yuqori ballar</strong>
-          <div class="schema-cols">ORDER BY ball DESC</div>
-        </li>
-        <li class="schema-item" onclick="setQuery(`SELECT * FROM talabalar WHERE ball >= 85;`)">
-          <strong>2. A'lochi talabalar (85+)</strong>
-          <div class="schema-cols">WHERE ball >= 85</div>
-        </li>
-        <li class="schema-item" onclick="setQuery(`INSERT INTO talabalar (ism, guruh, ball) VALUES ('Sevinchbonu', 'ATT-202', 98);`)">
-          <strong>3. Yangi talaba qo'shish</strong>
-          <div class="schema-cols">INSERT INTO talabalar...</div>
-        </li>
-        <li class="schema-item" onclick="setQuery(`UPDATE talabalar SET ball = 100 WHERE ism = 'Sevinchbonu';`)">
-          <strong>4. Ma'lumotni yangilash</strong>
-          <div class="schema-cols">UPDATE talabalar SET...</div>
-        </li>
-        <li class="schema-item" onclick="setQuery(`CREATE TABLE loyihalar (id, nomi, holati);`)">
-          <strong>5. Yangi jadval yaratish</strong>
-          <div class="schema-cols">CREATE TABLE loyihalar...</div>
-        </li>
-      </ul>
+
+      <!-- 2. Tanlangan jadvalga qo'lda qator (ro'yxat) kiritish -->
+      <div class="manual-box" style="border-color: rgba(56, 189, 248, 0.35);">
+        <h4>✍️ <span id="activeTblLabel" style="color:var(--accent-cyan);">talabalar</span> jadvaliga qo'lda yozish</h4>
+        <div id="dynamicRowInputs"></div>
+        <button class="btn btn-run" style="width:100%; justify-content:center;" onclick="insertRowManual()">+ Ro'yxatga Qo'shish</button>
+      </div>
     </aside>
 
-    <!-- O'rta panel: Kod yozish va Natija oynasi -->
-    <section class="editor-wrapper">
+    <!-- O'RTA USTUN: SQL Muharrir + Aqlli Autocomplete + Natija -->
+    <section class="editor-section">
       <div class="card">
         <div class="card-header">
-          <span>💻 SQL Kod Muharriri (MySQL / TiDB Sintaksis)</span>
-          <span style="font-size: 11px; color: var(--text-muted);">Ctrl + Enter = Run</span>
+          <span>💻 Aqlli SQL Kod Muharriri (MySQL Sintaksis & Xotira)</span>
+          <span style="font-size: 11px; color: var(--accent-pink);">Xotiradagi so'zlar: <b id="memCount">0</b> ta</span>
         </div>
-        <div class="toolbar">
-          <button class="btn btn-run" onclick="runSQL()">▶ Run SQL</button>
-          <button class="btn" onclick="formatSQL()">✨ Formatlash</button>
+
+        <!-- Tezkor SQL buyruq tugmalari -->
+        <div class="keyword-bar">
+          <button class="kw-btn" onclick="insertToken('SELECT * FROM ')">SELECT *</button>
+          <button class="kw-btn" onclick="insertToken('INSERT INTO ')">INSERT INTO</button>
+          <button class="kw-btn" onclick="insertToken('VALUES ()')">VALUES</button>
+          <button class="kw-btn" onclick="insertToken('UPDATE ')">UPDATE</button>
+          <button class="kw-btn" onclick="insertToken('DELETE FROM ')">DELETE</button>
+          <button class="kw-btn" onclick="insertToken('CREATE TABLE ')">CREATE TABLE</button>
+          <button class="kw-btn" onclick="insertToken('WHERE ')">WHERE</button>
+          <button class="kw-btn" onclick="insertToken('ORDER BY ')">ORDER BY</button>
+          <button class="kw-btn" onclick="insertToken('INT PRIMARY KEY AUTO_INCREMENT')">INT PK</button>
+          <button class="kw-btn" onclick="insertToken('VARCHAR(100)')">VARCHAR</button>
+        </div>
+
+        <div class="editor-container">
+          <textarea id="sqlEditor" spellcheck="false" oninput="handleEditorInput()" onkeydown="handleEditorKeydown(event)">SELECT * FROM talabalar ORDER BY ball DESC;</textarea>
+
+          <!-- "Mana buni yozmoqchimisiz?" oynasi -->
+          <div class="autocomplete-popup" id="acPopup">
+            <div class="ac-title">💡 Mana buni yozmoqchimisiz? (Bosish yoki <b>Tab</b> bilan tanlang):</div>
+            <div class="ac-suggestions" id="acSuggestions"></div>
+          </div>
+        </div>
+
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;">
+          <button class="btn btn-run" onclick="runSQL()">▶ Run SQL (Ctrl+Enter)</button>
+          <button class="btn" onclick="formatSQL()">✨ Tartiblash</button>
           <button class="btn" onclick="copySQL()">📋 Nusxalash</button>
           <button class="btn" onclick="clearEditor()">🧹 Tozalash</button>
           <button class="btn" onclick="resetDemoDB()">🔄 Bazani tiklash</button>
         </div>
-        <textarea id="sqlEditor" spellcheck="false" onkeydown="if(event.ctrlKey && event.key==='Enter') runSQL()">SELECT * FROM talabalar ORDER BY ball DESC;</textarea>
       </div>
 
+      <!-- Natija oynasi -->
       <div class="card">
         <div class="card-header">
-          <span>📊 Natija va Javob Oynasi</span>
-          <div style="display:flex; gap:8px;">
-            <button class="btn" style="padding:4px 10px; font-size:11px;" onclick="switchView('table')">Jadval</button>
-            <button class="btn" style="padding:4px 10px; font-size:11px;" onclick="switchView('json')">JSON</button>
+          <span>📊 Natija va Ma'lumotlar Jadvali</span>
+          <div style="display:flex; gap:6px;">
+            <button class="btn" style="padding:4px 9px; font-size:11px;" onclick="switchView('table')">Jadval</button>
+            <button class="btn" style="padding:4px 9px; font-size:11px;" onclick="switchView('json')">JSON</button>
           </div>
         </div>
-        <div id="statusBar" class="status-bar">Tayyor. Kod yozing va "Run SQL" tugmasini bosing.</div>
+        <div id="statusBar" class="status-bar">Tayyor. Kod yozing yoki chap tomondan jadval tanlang.</div>
         <div class="result-box" id="resultBox"></div>
       </div>
     </section>
 
-    <!-- O'ng panel: Sun'iy Intellekt (AI) Yordamchi -->
-    <aside class="card ai-panel">
+    <!-- O'NG USTUN: Kuchaytirilgan AI SQL Ustoz -->
+    <aside class="card">
       <div class="card-header">
-        <span>🤖 AI SQL Assistent</span>
+        <span>🤖 Kuchaytirilgan AI SQL Ustoz</span>
       </div>
-      <div class="ai-input-group">
-        <input type="text" id="aiPrompt" class="ai-input" placeholder="O'zbekcha yozing: masalan, '90 dan yuqori ballarni chiqar'..." onkeydown="if(event.key==='Enter') askAI()">
-        <div style="display:flex; gap:8px;">
-          <button class="btn btn-ai" style="flex:1; justify-content:center;" onclick="askAI()">✨ AI Kod Yozsin</button>
-          <button class="btn" onclick="explainCurrentSQL()">🔍 Kodni Tushuntir</button>
+
+      <div class="ai-chat-history" id="aiChat">
+        <div class="ai-msg bot">
+          Assalomu alaykum, <strong>Sevinchbonu</strong>! Men sizning shaxsiy <strong>AI SQL Ustozi</strong>ngizman.<br><br>
+          Menga istalgan savol bering:<br>
+          • <em>"Qanday qilib yangi jadval yarataman?"</em><br>
+          • <em>"Nima qilsam bali 90 dan yuqori talabalar chiqadi?"</em><br>
+          • <em>"Ma'lumotni qanday o'zgartiraman?"</em><br>
+          • Yoki muharrirdagi kod xatosini tekshirish uchun <strong>"Kodni Tekshir"</strong> tugmasini bosing!
         </div>
       </div>
 
-      <div class="ai-response" id="aiResponse">
-        Salom! Men sizning <strong>AI SQL yordamchingizman</strong>.<br><br>
-        • Yuqoriga oddiy o'zbek tilida buyruq yozing (masalan: <em>"yangi talaba qo'sh"</em> yoki <em>"fanlar jadvalini ko'rsat"</em>) — men SQL kod tayyorlab beraman.<br>
-        • Yoki <strong>"Kodni Tushuntir"</strong> tugmasini bosing — muharrirdagi SQL kodingizni tahlil qilib, xatolarini tekshiraman.
+      <input type="text" id="aiPrompt" class="form-input" placeholder="Savolingizni yozing: nima qilsam chiqadi?..." onkeydown="if(event.key==='Enter') askAI()">
+      <div style="display:flex; gap:6px; margin-bottom:10px;">
+        <button class="btn btn-ai" style="flex:1; justify-content:center;" onclick="askAI()">✨ AI Javob Bersin</button>
+        <button class="btn" onclick="explainCurrentSQL()">🔍 Kodni Tekshir</button>
       </div>
 
-      <div class="api-key-box">
-        <label for="geminiKey">🔑 Ixtiyoriy: Jonli Gemini API kaliti (haqiqiy SI uchun):</label>
-        <input type="password" id="geminiKey" class="ai-input" style="margin-top:6px;" placeholder="AIzaSy..." onchange="saveApiKey()">
+      <div style="border-top: 1px dashed rgba(148,163,184,0.25); padding-top:8px;">
+        <label style="font-size:11px; color:var(--text-muted);">🔑 Jonli Gemini API kaliti (ixtiyoriy, cheksiz savollar uchun):</label>
+        <input type="password" id="geminiKey" class="form-input" style="margin-top:4px; margin-bottom:0;" placeholder="AIzaSy..." onchange="saveApiKey()">
       </div>
     </aside>
   </main>
 
 <script>
 /* =========================================================
-   1. JONLI IT / NEYRON TARMOQ FON ANIMATSIYASI
+   1. KREATIV KIBER-FON (NEYRON TARMOQ + KOD OQIMI + PULS)
    ========================================================= */
-const canvas = document.getElementById('techCanvas');
+const canvas = document.getElementById('cyberCanvas');
 const ctx = canvas.getContext('2d');
-let animRunning = true;
+let bgMode = 2; // 2 = Yuqori, 1 = O'rtacha, 0 = To'xtatilgan
 let particles = [];
+let codeDrops = [];
 let mouse = { x: null, y: null };
+const symbols = "01SELECTFROMWHEREINSERTINTOINTVARCHARATT2026{}[]<>";
 
 function resizeCanvas() {
   canvas.width = window.innerWidth;
   canvas.height = window.innerHeight;
+  initCodeRain();
 }
 window.addEventListener('resize', resizeCanvas);
-resizeCanvas();
 
 window.addEventListener('mousemove', e => {
   mouse.x = e.clientX;
   mouse.y = e.clientY;
 });
 
-class NodeParticle {
+function initCodeRain() {
+  const cols = Math.floor(canvas.width / 28);
+  codeDrops = Array(cols).fill(1).map(() => Math.random() * -50);
+}
+
+class CyberNode {
   constructor() {
     this.x = Math.random() * canvas.width;
     this.y = Math.random() * canvas.height;
-    this.vx = (Math.random() - 0.5) * 0.75;
-    this.vy = (Math.random() - 0.5) * 0.75;
-    this.radius = Math.random() * 2 + 1.2;
+    this.vx = (Math.random() - 0.5) * 1.15;
+    this.vy = (Math.random() - 0.5) * 1.15;
+    this.radius = Math.random() * 2.4 + 1.2;
+    this.color = Math.random() > 0.35 ? '#38bdf8' : '#f472b6';
+    this.pulse = Math.random() * Math.PI * 2;
   }
   update() {
     this.x += this.vx;
     this.y += this.vy;
+    this.pulse += 0.05;
     if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
     if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
   }
   draw() {
+    const r = this.radius + Math.sin(this.pulse) * 0.7;
     ctx.beginPath();
-    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-    ctx.fillStyle = '#38bdf8';
+    ctx.arc(this.x, this.y, Math.max(0.8, r), 0, Math.PI * 2);
+    ctx.fillStyle = this.color;
     ctx.fill();
   }
 }
 
 function initParticles() {
   particles = [];
-  const count = Math.min(85, Math.floor((canvas.width * canvas.height) / 16000));
-  for (let i = 0; i < count; i++) particles.push(new NodeParticle());
+  const count = Math.min(125, Math.floor((canvas.width * canvas.height) / 11000));
+  for (let i = 0; i < count; i++) particles.push(new CyberNode());
 }
+
+resizeCanvas();
 initParticles();
 
-function animateBg() {
-  if (!animRunning) return;
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
+function animateCyberBg() {
+  if (bgMode === 0) return;
 
+  ctx.fillStyle = 'rgba(4, 7, 17, 0.28)';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  // Mayin kiber-kod yomg'iri
+  if (bgMode === 2) {
+    ctx.font = '12px monospace';
+    for (let i = 0; i < codeDrops.length; i++) {
+      if (Math.random() > 0.96) {
+        const char = symbols[Math.floor(Math.random() * symbols.length)];
+        ctx.fillStyle = 'rgba(56, 189, 248, 0.16)';
+        ctx.fillText(char, i * 28, codeDrops[i] * 20);
+      }
+      codeDrops[i] += 0.35;
+      if (codeDrops[i] * 20 > canvas.height && Math.random() > 0.975) {
+        codeDrops[i] = 0;
+      }
+    }
+  }
+
+  // Harakatlanuvchi tugunlar va ulanish chiziqlari
   for (let i = 0; i < particles.length; i++) {
     particles[i].update();
     particles[i].draw();
@@ -516,9 +702,9 @@ function animateBg() {
       const dx = particles[i].x - particles[j].x;
       const dy = particles[i].y - particles[j].y;
       const dist = Math.sqrt(dx * dx + dy * dy);
-      if (dist < 135) {
+      if (dist < 145) {
         ctx.beginPath();
-        ctx.strokeStyle = `rgba(56, 189, 248, ${0.22 * (1 - dist / 135)})`;
+        ctx.strokeStyle = `rgba(56, 189, 248, ${0.26 * (1 - dist / 145)})`;
         ctx.lineWidth = 1;
         ctx.moveTo(particles[i].x, particles[i].y);
         ctx.lineTo(particles[j].x, particles[j].y);
@@ -530,98 +716,339 @@ function animateBg() {
       const dx = particles[i].x - mouse.x;
       const dy = particles[i].y - mouse.y;
       const dist = Math.sqrt(dx * dx + dy * dy);
-      if (dist < 160) {
+      if (dist < 180) {
         ctx.beginPath();
-        ctx.strokeStyle = `rgba(168, 85, 247, ${0.45 * (1 - dist / 160)})`;
-        ctx.lineWidth = 1.2;
+        ctx.strokeStyle = `rgba(244, 114, 182, ${0.55 * (1 - dist / 180)})`;
+        ctx.lineWidth = 1.4;
         ctx.moveTo(particles[i].x, particles[i].y);
         ctx.lineTo(mouse.x, mouse.y);
         ctx.stroke();
       }
     }
   }
-  requestAnimationFrame(animateBg);
+  requestAnimationFrame(animateCyberBg);
 }
-animateBg();
+animateCyberBg();
 
-function toggleAnimation() {
-  animRunning = !animRunning;
-  const btn = document.getElementById('animBtn');
-  btn.textContent = animRunning ? '⚡ Jonli fon: YOQILGAN' : '⏸ Jonli fon: TO\'XTATILGAN';
-  if (animRunning) animateBg();
+function toggleCyberBg() {
+  const btn = document.getElementById('bgToggleBtn');
+  if (bgMode === 2) {
+    bgMode = 0;
+    btn.textContent = '⏸ Kiber-fon: TO\'XTATILGAN';
+  } else {
+    bgMode = 2;
+    btn.textContent = '⚡ Kiber-fon: YUQORI';
+    animateCyberBg();
+  }
 }
 
 /* =========================================================
-   2. BRAUZER ICHIDAGI TEZKOR SQL DVIGATELI (LOCAL SANDBOX)
+   2. MA'LUMOTLAR BAZASI VA QO'LDA JADVAL / RO'YXAT KIRITISH
    ========================================================= */
 const defaultDB = {
   talabalar: [
-    { id: 1, ism: "Akramova Sevinchbonu", guruh: "ATT-202", ball: 98 },
+    { id: 1, ism: "Akramova Sevinchbonu", guruh: "ATT-202", ball: 99 },
     { id: 2, ism: "Aliyev Sardor", guruh: "ATT-202", ball: 86 },
     { id: 3, ism: "Karimova Madina", guruh: "ATT-201", ball: 92 },
-    { id: 4, ism: "Tursunov Bekzod", guruh: "ATT-202", ball: 79 },
-    { id: 5, ism: "Rahimova Dilnoza", guruh: "ATT-201", ball: 88 }
+    { id: 4, ism: "Tursunov Bekzod", guruh: "ATT-202", ball: 81 }
   ],
   fanlar: [
     { id: 1, fan_nomi: "Ma'lumotlar bazasi (MySQL)", kredit: 6, semestr: 3 },
     { id: 2, fan_nomi: "Kompyuter tarmoqlari", kredit: 5, semestr: 3 },
-    { id: 3, fan_nomi: "Sun'iy intellekt asoslari", kredit: 6, semestr: 4 }
+    { id: 3, fan_nomi: "Sun'iy intellekt texnologiyalari", kredit: 6, semestr: 4 }
   ]
 };
 
-let db = JSON.parse(localStorage.getItem('att_sql_db')) || JSON.parse(JSON.stringify(defaultDB));
+let db = JSON.parse(localStorage.getItem('att_sevinch_db')) || JSON.parse(JSON.stringify(defaultDB));
+let tableSchemas = JSON.parse(localStorage.getItem('att_sevinch_schemas')) || {
+  talabalar: ['ism', 'guruh', 'ball'],
+  fanlar: ['fan_nomi', 'kredit', 'semestr']
+};
+let activeTable = 'talabalar';
 let lastResultRows = [];
 let currentView = 'table';
 
-function saveDB() {
-  localStorage.setItem('att_sql_db', JSON.stringify(db));
+function saveAllDB() {
+  localStorage.setItem('att_sevinch_db', JSON.stringify(db));
+  localStorage.setItem('att_sevinch_schemas', JSON.stringify(tableSchemas));
   renderSchemas();
+  renderManualRowForm();
 }
 
 function resetDemoDB() {
   db = JSON.parse(JSON.stringify(defaultDB));
-  saveDB();
+  tableSchemas = {
+    talabalar: ['ism', 'guruh', 'ball'],
+    fanlar: ['fan_nomi', 'kredit', 'semestr']
+  };
+  activeTable = 'talabalar';
+  saveAllDB();
   setStatus("Baza boshlang'ich holatga qaytarildi.", false);
-  runSQL();
+  setQuery("SELECT * FROM talabalar;");
 }
 
 function renderSchemas() {
   const ul = document.getElementById('schemaList');
+  const keys = Object.keys(db);
+  document.getElementById('tblCount').textContent = keys.length + " ta";
   ul.innerHTML = '';
-  Object.keys(db).forEach(tbl => {
-    const cols = db[tbl].length ? Object.keys(db[tbl][0]).join(', ') : 'bo\'sh jadval';
+
+  keys.forEach(tbl => {
+    const cols = tableSchemas[tbl] || (db[tbl].length ? Object.keys(db[tbl][0]).filter(k => k !== 'id') : ['nomi']);
     const li = document.createElement('li');
-    li.className = 'schema-item';
-    li.onclick = () => setQuery(`SELECT * FROM ${tbl};`);
-    li.innerHTML = `<strong>📋 ${tbl}</strong> (${db[tbl].length} qator)<div class="schema-cols">${cols}</div>`;
+    li.className = 'schema-item' + (tbl === activeTable ? ' active-tbl' : '');
+    li.onclick = () => {
+      activeTable = tbl;
+      renderSchemas();
+      renderManualRowForm();
+      setQuery(`SELECT * FROM ${tbl};`);
+    };
+    li.innerHTML = `
+      <div>
+        <strong>📋 ${tbl}</strong> <span style="color:#34d399; font-size:11px;">(${db[tbl].length})</span>
+        <div class="schema-cols">id, ${cols.join(', ')}</div>
+      </div>
+    `;
     ul.appendChild(li);
   });
 }
 
+// Qo'lda yangi jadval yaratish
+function createTableManual() {
+  const nameRaw = document.getElementById('newTblName').value.trim().toLowerCase().replace(/[^a-z0-9_]/g, '_');
+  const colsRaw = document.getElementById('newTblCols').value.trim();
+
+  if (!nameRaw || !colsRaw) {
+    return setStatus("⚠️ Jadval nomi va kamida bitta ustun nomini kiriting!", true);
+  }
+
+  const cols = colsRaw.split(',').map(c => c.trim().toLowerCase().replace(/[^a-z0-9_]/g, '_')).filter(Boolean);
+  if (!cols.length) return setStatus("⚠️ Ustun nomlarini vergul bilan yozing.", true);
+
+  db[nameRaw] = [];
+  tableSchemas[nameRaw] = cols;
+  activeTable = nameRaw;
+  rememberWords([nameRaw, ...cols]);
+  saveAllDB();
+
+  document.getElementById('newTblName').value = '';
+  document.getElementById('newTblCols').value = '';
+
+  const sqlCode = `CREATE TABLE ${nameRaw} (id INT PRIMARY KEY AUTO_INCREMENT, ${cols.map(c => c + ' VARCHAR(100)').join(', ')});`;
+  document.getElementById('sqlEditor').value = sqlCode;
+  setStatus(`✅ '${nameRaw}' jadvali yaratildi! Endi pastdagi formadan qo'lda ma'lumot kiriting.`, false);
+  renderResults([]);
+}
+
+// Tanlangan jadvalga qo'lda yozib ma'lumot qo'shish oynasi
+function renderManualRowForm() {
+  document.getElementById('activeTblLabel').textContent = activeTable;
+  const container = document.getElementById('dynamicRowInputs');
+  const cols = tableSchemas[activeTable] || (db[activeTable]?.length ? Object.keys(db[activeTable][0]).filter(k => k !== 'id') : ['qiymat']);
+  container.innerHTML = '';
+
+  cols.forEach(col => {
+    const inp = document.createElement('input');
+    inp.type = 'text';
+    inp.className = 'form-input';
+    inp.id = 'manual_col_' + col;
+    inp.placeholder = `${col} kiriting...`;
+    container.appendChild(inp);
+  });
+}
+
+function insertRowManual() {
+  const cols = tableSchemas[activeTable] || ['qiymat'];
+  const newRow = {
+    id: db[activeTable].length ? Math.max(...db[activeTable].map(x => x.id || 0)) + 1 : 1
+  };
+  let hasValue = false;
+  const valList = [];
+
+  cols.forEach(col => {
+    const el = document.getElementById('manual_col_' + col);
+    let val = el ? el.value.trim() : '';
+    if (val !== '') hasValue = true;
+    rememberWords([val]);
+    const parsed = (val !== '' && !isNaN(Number(val))) ? Number(val) : val;
+    newRow[col] = parsed;
+    valList.push(typeof parsed === 'number' ? parsed : `'${parsed}'`);
+    if (el) el.value = '';
+  });
+
+  if (!hasValue) return setStatus("⚠️ Kamida bitta maydonni to'ldiring!", true);
+
+  db[activeTable].push(newRow);
+  saveAllDB();
+
+  const generatedInsert = `INSERT INTO ${activeTable} (${cols.join(', ')}) VALUES (${valList.join(', ')});`;
+  document.getElementById('sqlEditor').value = generatedInsert;
+  setStatus(`✅ Ma'lumot '${activeTable}' jadvaliga qo'shildi!`, false);
+  renderResults(db[activeTable]);
+}
+
+function deleteRowById(id) {
+  db[activeTable] = db[activeTable].filter(r => r.id !== id);
+  saveAllDB();
+  setStatus(`🗑️ ID=${id} bo'lgan yozuv o'chirildi.`, false);
+  renderResults(db[activeTable]);
+}
+
+/* =========================================================
+   3. AQLLI AVTO-TO'LDIRISH VA SO'Z XOTIRASI
+   ========================================================= */
+const sqlKeywords = [
+  "SELECT", "FROM", "WHERE", "INSERT INTO", "VALUES", "UPDATE", "SET",
+  "DELETE FROM", "CREATE TABLE", "DROP TABLE", "ORDER BY", "GROUP BY",
+  "ASC", "DESC", "AND", "OR", "LIKE", "INT", "VARCHAR(100)", "PRIMARY KEY",
+  "AUTO_INCREMENT", "TIMESTAMP", "NOT NULL", "COUNT(*)", "AVG(", "MAX(", "MIN("
+];
+
+let wordMemory = JSON.parse(localStorage.getItem('att_word_memory')) || [
+  "Sevinchbonu", "ATT-202", "talabalar", "fanlar", "guruhdoshlar"
+];
+let currentSuggestions = [];
+
+function updateMemCounter() {
+  document.getElementById('memCount').textContent = wordMemory.length;
+}
+updateMemCounter();
+
+function rememberWords(words) {
+  let changed = false;
+  words.forEach(w => {
+    if (!w || typeof w !== 'string') return;
+    const clean = w.replace(/[^a-zA-Z0-9_'-]/g, '').trim();
+    if (clean.length >= 2 && !sqlKeywords.includes(clean.toUpperCase()) && !wordMemory.includes(clean)) {
+      wordMemory.unshift(clean);
+      if (wordMemory.length > 150) wordMemory.pop();
+      changed = true;
+    }
+  });
+  if (changed) {
+    localStorage.setItem('att_word_memory', JSON.stringify(wordMemory));
+    updateMemCounter();
+  }
+}
+
+function getCurrentWordInfo() {
+  const ed = document.getElementById('sqlEditor');
+  const pos = ed.selectionStart;
+  const textBefore = ed.value.slice(0, pos);
+  const match = textBefore.match(/([a-zA-Z0-9_'-]+)$/);
+  return match ? { word: match[1], start: pos - match[1].length, end: pos } : null;
+}
+
+function handleEditorInput() {
+  const info = getCurrentWordInfo();
+  const popup = document.getElementById('acPopup');
+  const box = document.getElementById('acSuggestions');
+
+  if (!info || info.word.length < 1) {
+    popup.style.display = 'none';
+    currentSuggestions = [];
+    return;
+  }
+
+  const query = info.word.toLowerCase();
+  const dynamicTables = Object.keys(db);
+  const dynamicCols = Object.values(tableSchemas).flat();
+
+  // 1. Avval yozilgan xotiradagi so'zlar + jadval/ustun nomlari
+  const memoryPool = Array.from(new Set([...wordMemory, ...dynamicTables, ...dynamicCols]));
+  const memMatches = memoryPool
+    .filter(w => w.toLowerCase().includes(query) && w.toLowerCase() !== query)
+    .map(w => ({ text: w, isMem: true }));
+
+  // 2. SQL buyruqlari (boshi yoki o'rtasidan qidiradi)
+  const kwMatches = sqlKeywords
+    .filter(k => k.toLowerCase().includes(query) && k.toLowerCase() !== query)
+    .map(k => ({ text: k, isMem: false }));
+
+  currentSuggestions = [...memMatches, ...kwMatches].slice(0, 7);
+
+  if (!currentSuggestions.length) {
+    popup.style.display = 'none';
+    return;
+  }
+
+  box.innerHTML = '';
+  currentSuggestions.forEach((item, idx) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'ac-chip' + (idx === 0 ? ' first-chip' : '') + (item.isMem ? ' memory-chip' : '');
+    btn.textContent = item.isMem ? `🧠 ${item.text}` : item.text;
+    btn.onclick = () => applySuggestion(item.text);
+    box.appendChild(btn);
+  });
+
+  popup.style.display = 'block';
+}
+
+function applySuggestion(replacement) {
+  const ed = document.getElementById('sqlEditor');
+  const info = getCurrentWordInfo();
+  if (!info) return;
+
+  const before = ed.value.slice(0, info.start);
+  const after = ed.value.slice(info.end);
+  ed.value = before + replacement + ' ' + after;
+  const newPos = before.length + replacement.length + 1;
+  ed.focus();
+  ed.setSelectionRange(newPos, newPos);
+  document.getElementById('acPopup').style.display = 'none';
+  currentSuggestions = [];
+}
+
+function handleEditorKeydown(e) {
+  if (e.ctrlKey && e.key === 'Enter') {
+    e.preventDefault();
+    runSQL();
+    return;
+  }
+  if ((e.key === 'Tab' || e.key === 'Enter') && currentSuggestions.length > 0 && document.getElementById('acPopup').style.display === 'block') {
+    if (e.key === 'Tab') {
+      e.preventDefault();
+      applySuggestion(currentSuggestions[0].text);
+    }
+  }
+}
+
+function insertToken(token) {
+  const ed = document.getElementById('sqlEditor');
+  const start = ed.selectionStart;
+  const end = ed.selectionEnd;
+  ed.value = ed.value.slice(0, start) + token + ed.value.slice(end);
+  ed.focus();
+  ed.setSelectionRange(start + token.length, start + token.length);
+}
+
+/* =========================================================
+   4. SQL KODLARNI BAJARISH DVIGATELI
+   ========================================================= */
 function setQuery(q) {
   document.getElementById('sqlEditor').value = q;
+  document.getElementById('acPopup').style.display = 'none';
   runSQL();
 }
 
 function formatSQL() {
   const ed = document.getElementById('sqlEditor');
   let q = ed.value.trim().replace(/\s+/g, ' ');
-  const keywords = ['SELECT', 'FROM', 'WHERE', 'ORDER BY', 'GROUP BY', 'INSERT INTO', 'VALUES', 'UPDATE', 'SET', 'DELETE FROM', 'CREATE TABLE'];
-  keywords.forEach(kw => {
-    const reg = new RegExp(`\\b${kw}\\b`, 'gi');
-    q = q.replace(reg, `\n${kw}`);
+  ['SELECT', 'FROM', 'WHERE', 'ORDER BY', 'GROUP BY', 'INSERT INTO', 'VALUES', 'UPDATE', 'SET', 'DELETE FROM', 'CREATE TABLE'].forEach(kw => {
+    q = q.replace(new RegExp(`\\b${kw}\\b`, 'gi'), `\n${kw}`);
   });
   ed.value = q.trim();
 }
 
 function copySQL() {
-  const ed = document.getElementById('sqlEditor');
-  navigator.clipboard.writeText(ed.value);
-  setStatus("SQL kod nusxalandi!", false);
+  navigator.clipboard.writeText(document.getElementById('sqlEditor').value);
+  setStatus("📋 SQL kod nusxalandi!", false);
 }
 
 function clearEditor() {
   document.getElementById('sqlEditor').value = '';
+  document.getElementById('acPopup').style.display = 'none';
   document.getElementById('sqlEditor').focus();
 }
 
@@ -631,8 +1058,8 @@ function setStatus(msg, isError) {
   sb.className = isError ? 'status-bar status-error' : 'status-bar';
 }
 
-function switchView(view) {
-  currentView = view;
+function switchView(v) {
+  currentView = v;
   renderResults(lastResultRows);
 }
 
@@ -640,7 +1067,7 @@ function renderResults(rows) {
   lastResultRows = rows;
   const box = document.getElementById('resultBox');
   if (!rows || !rows.length) {
-    box.innerHTML = '<div style="padding:14px; color:#94a3b8;">Natija bo\'sh (0 ta qator topildi).</div>';
+    box.innerHTML = '<div style="padding:14px; color:#94a3b8;">Natija bo\'sh (0 ta qator). Chap paneldan qo\'lda ma\'lumot qo\'shishingiz mumkin.</div>';
     return;
   }
 
@@ -652,10 +1079,15 @@ function renderResults(rows) {
   const cols = Object.keys(rows[0]);
   let html = '<table><thead><tr>';
   cols.forEach(c => html += `<th>${c}</th>`);
+  if (cols.includes('id') && db[activeTable]) html += '<th>Amal</th>';
   html += '</tr></thead><tbody>';
+
   rows.forEach(r => {
     html += '<tr>';
     cols.forEach(c => html += `<td>${r[c] !== undefined ? r[c] : ''}</td>`);
+    if (cols.includes('id') && db[activeTable]) {
+      html += `<td><button class="del-row-btn" onclick="deleteRowById(${r.id})">O'chirish</button></td>`;
+    }
     html += '</tr>';
   });
   html += '</tbody></table>';
@@ -664,7 +1096,11 @@ function renderResults(rows) {
 
 function runSQL() {
   const raw = document.getElementById('sqlEditor').value.trim().replace(/;+$/, '');
-  if (!raw) return setStatus("Xatolik: SQL buyruq yozilmadi.", true);
+  document.getElementById('acPopup').style.display = 'none';
+  if (!raw) return setStatus("❌ Xatolik: SQL buyruq yozilmadi.", true);
+
+  // Yozilgan so'zlarni xotiraga saqlash
+  rememberWords(raw.split(/[\s,();'"]+/));
 
   const t0 = performance.now();
   try {
@@ -672,14 +1108,18 @@ function runSQL() {
     const selectMatch = raw.match(/^SELECT\s+(.+?)\s+FROM\s+([a-zA-Z0-9_]+)(?:\s+WHERE\s+(.+?))?(?:\s+ORDER\s+BY\s+([a-zA-Z0-9_]+)(?:\s+(ASC|DESC))?)?$/i);
     if (selectMatch) {
       const [, colsPart, tblName, wherePart, orderCol, orderDir] = selectMatch;
-      const tbl = db[tblName.toLowerCase()];
-      if (!tbl) throw new Error(`'${tblName}' nomli jadval topilmadi.`);
+      const key = tblName.toLowerCase();
+      const tbl = db[key];
+      if (!tbl) throw new Error(`'${tblName}' jadvali topilmadi.`);
+
+      activeTable = key;
+      renderSchemas();
+      renderManualRowForm();
 
       let rows = [...tbl];
-
       if (wherePart) {
         const wMatch = wherePart.match(/^([a-zA-Z0-9_]+)\s*(=|!=|>=|<=|>|<|LIKE)\s*(.+)$/i);
-        if (!wMatch) throw new Error("WHERE sharti noto'g'ri yozilgan. Masalan: WHERE ball >= 85");
+        if (!wMatch) throw new Error("WHERE sharti noto'g'ri. Namuna: WHERE ball >= 85");
         let [, col, op, val] = wMatch;
         val = val.trim().replace(/^['"]|['"]$/g, '');
         rows = rows.filter(r => {
@@ -698,11 +1138,7 @@ function runSQL() {
 
       if (orderCol) {
         const dir = (orderDir || 'ASC').toUpperCase();
-        rows.sort((a, b) => {
-          if (a[orderCol] < b[orderCol]) return dir === 'ASC' ? -1 : 1;
-          if (a[orderCol] > b[orderCol]) return dir === 'ASC' ? 1 : -1;
-          return 0;
-        });
+        rows.sort((a, b) => (a[orderCol] < b[orderCol] ? (dir === 'ASC' ? -1 : 1) : a[orderCol] > b[orderCol] ? (dir === 'ASC' ? 1 : -1) : 0));
       }
 
       if (colsPart.trim() !== '*') {
@@ -715,7 +1151,7 @@ function runSQL() {
       }
 
       const ms = (performance.now() - t0).toFixed(1);
-      setStatus(`✅ Muvaffaqiyatli bajarildi (${rows.length} ta qator, ${ms} ms)`, false);
+      setStatus(`✅ Bajarildi: '${tblName}' jadvalidan ${rows.length} ta qator chiqdi (${ms} ms)`, false);
       renderResults(rows);
       return;
     }
@@ -724,25 +1160,25 @@ function runSQL() {
     const insertMatch = raw.match(/^INSERT\s+INTO\s+([a-zA-Z0-9_]+)\s*\((.+?)\)\s*VALUES\s*\((.+?)\)$/i);
     if (insertMatch) {
       const [, tblName, colsStr, valsStr] = insertMatch;
-      const tbl = db[tblName.toLowerCase()];
-      if (!tbl) throw new Error(`'${tblName}' nomli jadval topilmadi.`);
+      const key = tblName.toLowerCase();
+      if (!db[key]) throw new Error(`'${tblName}' jadvali topilmadi. Avval CREATE TABLE qiling.`);
 
       const cols = colsStr.split(',').map(s => s.trim());
       const vals = valsStr.split(',').map(s => {
         const v = s.trim();
-        if ((v.startsWith("'") && v.endsWith("'")) || (v.startsWith('"') && v.endsWith('"'))) {
-          return v.slice(1, -1);
-        }
+        if ((v.startsWith("'") && v.endsWith("'")) || (v.startsWith('"') && v.endsWith('"'))) return v.slice(1, -1);
         return isNaN(Number(v)) ? v : Number(v);
       });
 
-      const newRow = { id: tbl.length ? Math.max(...tbl.map(x => x.id || 0)) + 1 : 1 };
+      const newRow = { id: db[key].length ? Math.max(...db[key].map(x => x.id || 0)) + 1 : 1 };
       cols.forEach((c, idx) => newRow[c] = vals[idx]);
-      tbl.push(newRow);
-      saveDB();
+      db[key].push(newRow);
+      if (!tableSchemas[key]) tableSchemas[key] = cols;
+      activeTable = key;
+      saveAllDB();
 
-      setStatus(`✅ Yangi qator '${tblName}' jadvaliga qo'shildi!`, false);
-      renderResults(tbl);
+      setStatus(`✅ Yangi yozuv '${tblName}' jadvaliga qo'shildi!`, false);
+      renderResults(db[key]);
       return;
     }
 
@@ -750,8 +1186,8 @@ function runSQL() {
     const updateMatch = raw.match(/^UPDATE\s+([a-zA-Z0-9_]+)\s+SET\s+([a-zA-Z0-9_]+)\s*=\s*(.+?)\s+WHERE\s+([a-zA-Z0-9_]+)\s*=\s*(.+)$/i);
     if (updateMatch) {
       const [, tblName, setCol, setValRaw, whereCol, whereValRaw] = updateMatch;
-      const tbl = db[tblName.toLowerCase()];
-      if (!tbl) throw new Error(`'${tblName}' jadval topilmadi.`);
+      const key = tblName.toLowerCase();
+      if (!db[key]) throw new Error(`'${tblName}' jadval topilmadi.`);
 
       const clean = v => {
         v = v.trim();
@@ -762,16 +1198,15 @@ function runSQL() {
       const setVal = clean(setValRaw);
       const whereVal = clean(whereValRaw);
       let count = 0;
-
-      tbl.forEach(r => {
+      db[key].forEach(r => {
         if (String(r[whereCol]).toLowerCase() === String(whereVal).toLowerCase()) {
           r[setCol] = setVal;
           count++;
         }
       });
-      saveDB();
+      saveAllDB();
       setStatus(`✅ ${count} ta qator yangilandi.`, false);
-      renderResults(tbl);
+      renderResults(db[key]);
       return;
     }
 
@@ -779,78 +1214,107 @@ function runSQL() {
     const delMatch = raw.match(/^DELETE\s+FROM\s+([a-zA-Z0-9_]+)\s+WHERE\s+([a-zA-Z0-9_]+)\s*=\s*(.+)$/i);
     if (delMatch) {
       const [, tblName, whereCol, whereValRaw] = delMatch;
-      const tbl = db[tblName.toLowerCase()];
-      if (!tbl) throw new Error(`'${tblName}' jadval topilmadi.`);
+      const key = tblName.toLowerCase();
+      if (!db[key]) throw new Error(`'${tblName}' jadval topilmadi.`);
       const wVal = whereValRaw.trim().replace(/^['"]|['"]$/g, '');
-      const before = tbl.length;
-      db[tblName.toLowerCase()] = tbl.filter(r => String(r[whereCol]).toLowerCase() !== wVal.toLowerCase());
-      saveDB();
-      setStatus(`✅ ${before - db[tblName.toLowerCase()].length} ta qator o'chirildi.`, false);
-      renderResults(db[tblName.toLowerCase()]);
+      const before = db[key].length;
+      db[key] = db[key].filter(r => String(r[whereCol]).toLowerCase() !== wVal.toLowerCase());
+      saveAllDB();
+      setStatus(`✅ ${before - db[key].length} ta qator o'chirildi.`, false);
+      renderResults(db[key]);
       return;
     }
 
     // 5. CREATE TABLE
     const createMatch = raw.match(/^CREATE\s+TABLE\s+(?:IF\s+NOT\s+EXISTS\s+)?([a-zA-Z0-9_]+)\s*\((.+)\)$/i);
     if (createMatch) {
-      const [, tblName] = createMatch;
+      const [, tblName, colsDef] = createMatch;
       const key = tblName.toLowerCase();
+      const parsedCols = colsDef.split(',')
+        .map(part => part.trim().split(/\s+/)[0].toLowerCase())
+        .filter(c => c && c !== 'id');
+
       if (!db[key]) db[key] = [];
-      saveDB();
-      setStatus(`✅ '${tblName}' jadvali muvaffaqiyatli yaratildi!`, false);
+      tableSchemas[key] = parsedCols.length ? parsedCols : ['nomi'];
+      activeTable = key;
+      saveAllDB();
+
+      setStatus(`✅ '${tblName}' jadvali yaratildi! Endi chap paneldan qo'lda ma'lumot kiriting yoki INSERT yozing.`, false);
       renderResults([]);
       return;
     }
 
-    throw new Error("Buyruq sintaksisi tanilmadi. SELECT, INSERT INTO, UPDATE, DELETE FROM yoki CREATE TABLE ishlating.");
+    // 6. DROP TABLE
+    const dropMatch = raw.match(/^DROP\s+TABLE\s+(?:IF\s+EXISTS\s+)?([a-zA-Z0-9_]+)$/i);
+    if (dropMatch) {
+      const key = dropMatch[1].toLowerCase();
+      if (!db[key]) throw new Error(`'${key}' jadval topilmadi.`);
+      delete db[key];
+      delete tableSchemas[key];
+      activeTable = Object.keys(db)[0] || '';
+      saveAllDB();
+      setStatus(`🗑️ '${key}' jadvali o'chirildi.`, false);
+      renderResults([]);
+      return;
+    }
+
+    throw new Error("Sintaksis tanilmadi. AI Ustozdan yordam so'rang yoki namunalardan foydalaning.");
   } catch (err) {
     setStatus("❌ SQL Xatolik: " + err.message, true);
   }
 }
 
 /* =========================================================
-   3. HAQIQIY TIDB / NETLIFY BAZANI KO'RISH
+   5. TIDB / NETLIFY BAZANI TORTISH
    ========================================================= */
 async function syncNetlifyDB() {
-  setStatus("⏳ TiDB / Netlify bazadan ma'lumot yuklanmoqda...", false);
+  setStatus("⏳ TiDB / Netlify bazadan ma'lumot olinmoqda...", false);
   try {
     const res = await fetch("/.netlify/functions/api");
     const rows = await res.json();
     if (Array.isArray(rows)) {
       db.tidb_notes = rows;
-      saveDB();
+      tableSchemas.tidb_notes = rows.length ? Object.keys(rows[0]).filter(k => k !== 'id') : ['name'];
+      activeTable = 'tidb_notes';
+      saveAllDB();
       setQuery("SELECT * FROM tidb_notes;");
-      setStatus(`✅ TiDB bazadan ${rows.length} ta yozuv yuklandi va 'tidb_notes' jadvaliga saqlandi!`, false);
-    } else {
-      throw new Error("API javobi kutilgan formatda emas.");
+      setStatus(`✅ TiDB bazadan ${rows.length} ta yozuv yuklandi!`, false);
     }
   } catch (e) {
-    setStatus("⚠️ TiDB API faqat Netlify saytida ishlaydi (lokal brauzerda emas).", true);
+    setStatus("⚠️ TiDB ulanishi faqat Netlify saytida ishlaydi.", true);
   }
 }
 
 /* =========================================================
-   4. SUN'IY INTELLEKT (AI) YORDAMCHI
+   6. KUCHAYTIRILGAN AI SQL USTOZ VA MASLAHATCHI
    ========================================================= */
 function saveApiKey() {
-  const k = document.getElementById('geminiKey').value.trim();
-  localStorage.setItem('att_gemini_key', k);
+  localStorage.setItem('att_gemini_key', document.getElementById('geminiKey').value.trim());
 }
 document.getElementById('geminiKey').value = localStorage.getItem('att_gemini_key') || '';
 
+function appendChatMsg(htmlContent, sender) {
+  const chat = document.getElementById('aiChat');
+  const div = document.createElement('div');
+  div.className = 'ai-msg ' + sender;
+  div.innerHTML = htmlContent;
+  chat.appendChild(div);
+  chat.scrollTop = chat.scrollHeight;
+}
+
 async function askAI() {
-  const promptText = document.getElementById('aiPrompt').value.trim();
-  const out = document.getElementById('aiResponse');
+  const input = document.getElementById('aiPrompt');
+  const q = input.value.trim();
+  if (!q) return;
+
+  appendChatMsg(q, 'user');
+  input.value = '';
+
   const apiKey = localStorage.getItem('att_gemini_key');
+  const schemaSummary = Object.keys(db).map(t => `${t}(${(tableSchemas[t] || []).join(', ')})`).join('; ');
 
-  if (!promptText) {
-    out.innerHTML = "Iltimos, avval yuqoridagi maydonga savol yoki buyruq yozing.";
-    return;
-  }
-
-  // Agar foydalanuvchi Gemini API kalitini kiritgan bo'lsa — jonli SI ishlaydi
+  // 1. Agar Gemini API kaliti kiritilgan bo'lsa — haqiqiy SI javob beradi
   if (apiKey) {
-    out.innerHTML = "🤖 <em>Sun'iy intellekt o'ylamoqda...</em>";
     try {
       const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`, {
         method: "POST",
@@ -858,77 +1322,95 @@ async function askAI() {
         body: JSON.stringify({
           contents: [{
             parts: [{
-              text: `Sen SQL bo'yicha o'zbek tilidagi yordamchisan. Bazada 'talabalar(id, ism, guruh, ball)' va 'fanlar(id, fan_nomi, kredit, semestr)' jadvallari bor. Foydalanuvchi so'rovi: "${promptText}". Qisqa tushuntirish va tayyor SQL kod yozib ber.`
+              text: `Sen Akramova Sevinchbonuning SQL bo'yicha o'zbek tilidagi aqlli ustozisan. Hozirgi bazadagi jadvallar: ${schemaSummary}. Foydalanuvchi savoli: "${q}". Aniq tushuntirish va kerak bo'lsa tayyor SQL kod yozib ber.`
             }]
           }]
         })
       });
       const data = await resp.json();
       const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text || "Javob olinmadi.";
-      out.innerHTML = reply.replace(/```sql([\s\S]*?)```/g, '<div class="ai-code-snippet">$1</div>');
+      const formatted = reply.replace(/```sql([\s\S]*?)```/g, '<div class="ai-code">$1</div>');
+      appendChatMsg(formatted, 'bot');
       return;
-    } catch (err) {
-      out.innerHTML = "⚠️ Gemini API bilan ulanishda xatolik. Ichki AI ishga tushirildi...<br><br>";
+    } catch (e) {
+      // Xatolik bo'lsa ichki AI javob beradi
     }
   }
 
-  // Ichki aqlli AI (API kalitsiz ham darhol ishlaydi)
-  const p = promptText.toLowerCase();
-  let generatedSQL = "SELECT * FROM talabalar;";
-  let explanation = "Barcha talabalar ro'yxatini chiqaruvchi asosiy so'rov:";
+  // 2. Kuchaytirilgan Ichki Mantiqiy AI Ustoz
+  const p = q.toLowerCase();
+  let advice = "";
+  let code = "";
 
-  if (p.includes("fan")) {
-    generatedSQL = "SELECT * FROM fanlar;";
-    explanation = "O'quv rejasidagi barcha fanlarni ko'rsatuvchi SQL kod:";
-  } else if (p.includes("qo'sh") || p.includes("qosh") || p.includes("yangi talaba")) {
-    generatedSQL = "INSERT INTO talabalar (ism, guruh, ball) VALUES ('Yangi Talaba', 'ATT-202', 95);";
-    explanation = "Jadvalga yangi talaba ma'lumotini kiritish kodi:";
-  } else if (p.includes("o'chir") || p.includes("ochir")) {
-    generatedSQL = "DELETE FROM talabalar WHERE id = 4;";
-    explanation = "Ko'rsatilgan ID bo'yicha yozuvni o'chirish kodi:";
-  } else if (p.includes("yangila") || p.includes("o'zgartir")) {
-    generatedSQL = "UPDATE talabalar SET ball = 100 WHERE id = 1;";
-    explanation = "Talabaning balini yangilash uchun SQL buyruq:";
+  if (p.includes("jadval") && (p.includes("yarat") || p.includes("tuz") || p.includes("qanday"))) {
+    advice = "Yangi jadval yaratish uchun <strong>CREATE TABLE</strong> buyrug'idan foydalanasiz (yoki chap paneldagi <em>'Yangi Jadval Yaratish'</em> oynasiga nomini yozsangiz kifoya). Mana namuna:";
+    code = "CREATE TABLE guruhdoshlar (id INT PRIMARY KEY AUTO_INCREMENT, ism VARCHAR(100), telefon VARCHAR(50), baho INT);";
+  } else if (p.includes("qo'sh") || p.includes("qosh") || p.includes("kirit") || p.includes("insert")) {
+    const cols = tableSchemas[activeTable] || ['ism', 'guruh', 'ball'];
+    advice = `Hozirgi <strong>${activeTable}</strong> jadvaliga yangi ma'lumot kiritish uchun <strong>INSERT INTO</strong> buyrug'ini ishlating:`;
+    code = `INSERT INTO ${activeTable} (${cols.join(', ')}) VALUES (${cols.map(() => "'Qiymat'").join(', ')});`;
+  } else if (p.includes("o'chir") || p.includes("ochir") || p.includes("delete") || p.includes("drop")) {
+    advice = "Jadval ichidagi bitta qatorni o'chirish uchun <strong>DELETE FROM</strong>, butun jadvalni yo'qotish uchun esa <strong>DROP TABLE</strong> ishlatiladi:";
+    code = `DELETE FROM ${activeTable} WHERE id = 2;`;
+  } else if (p.includes("yangila") || p.includes("o'zgartir") || p.includes("update")) {
+    advice = "Mavjud ma'lumotni o'zgartirish uchun <strong>UPDATE ... SET ... WHERE</strong> buyrug'ini yozasiz (<code>WHERE</code> yozishni unutmang, aks holda hamma qator o'zgaradi!):";
+    code = "UPDATE talabalar SET ball = 100 WHERE ism = 'Akramova Sevinchbonu';";
+  } else if (p.includes("qidir") || p.includes("top") || p.includes("like") || p.includes("o'xshash")) {
+    advice = "So'zning bir qismi bo'yicha qidirish uchun <strong>LIKE</strong> operatori va <code>%</code> belgisidan foydalaniladi:";
+    code = "SELECT * FROM talabalar WHERE ism LIKE '%Sevinch%';";
   } else if (p.match(/\d+/)) {
     const num = p.match(/\d+/)[0];
-    generatedSQL = `SELECT * FROM talabalar WHERE ball >= ${num} ORDER BY ball DESC;`;
-    explanation = `Bali ${num} va undan yuqori bo'lgan talabalarni saralab chiqarish:`;
-  } else if (p.includes("sarala") || p.includes("yuqori") || p.includes("tartib")) {
-    generatedSQL = "SELECT * FROM talabalar ORDER BY ball DESC;";
-    explanation = "Talabalarni to'plagan bali bo'yicha kamayish tartibida saralash:";
+    advice = `Shart bo'yicha filtrlash uchun <strong>WHERE</strong> va saralash uchun <strong>ORDER BY</strong> buyruqlarini birgalikda ishlatamiz:`;
+    code = `SELECT * FROM talabalar WHERE ball >= ${num} ORDER BY ball DESC;`;
+  } else if (p.includes("nima qilsam") || p.includes("qanday") || p.includes("yordam")) {
+    advice = `Siz hozir <strong>${activeTable}</strong> jadvali bilan ishlayapsiz. Quyidagi amallardan birini bajarishingiz mumkin:<br>
+    1. <b>Ko'rish:</b> <code>SELECT * FROM ${activeTable};</code><br>
+    2. <b>Qo'shish:</b> Chap paneldagi formadan qo'lda yozing.<br>
+    3. <b>Saralash:</b> <code>ORDER BY ustun_nomi DESC</code> qo'shing.`;
+    code = `SELECT * FROM ${activeTable};`;
+  } else {
+    advice = `So'rovingiz bo'yicha <strong>${activeTable}</strong> jadvalidan ma'lumotlarni olish va saralash uchun mana bu kodni ishga tushirib ko'ring:`;
+    code = `SELECT * FROM ${activeTable};`;
   }
 
-  out.innerHTML = `
-    <strong>✨ Tayyor SQL yechim:</strong><br>${explanation}
-    <div class="ai-code-snippet">${generatedSQL}</div>
-    <button class="btn btn-run" style="width:100%; justify-content:center;" onclick="setQuery(\`${generatedSQL}\`)">▶ Muharrirga qo'yish va Ishga tushirish</button>
-  `;
+  let html = advice;
+  if (code) {
+    html += `<div class="ai-code">${code}</div>
+    <button class="btn btn-run" style="width:100%; justify-content:center; padding:6px;" onclick="setQuery(\`${code}\`)">▶ Muharrirga Qo'yish va Run</button>`;
+  }
+  appendChatMsg(html, 'bot');
 }
 
 function explainCurrentSQL() {
   const q = document.getElementById('sqlEditor').value.trim();
-  const out = document.getElementById('aiResponse');
   if (!q) {
-    out.innerHTML = "Muharrir bo'sh. Tahlil qilish uchun avval SQL kod yozing.";
+    appendChatMsg("Muharrir bo'sh. Avval SQL kod yozing, men uni tahlil qilib beraman.", 'bot');
     return;
   }
 
-  let tips = [];
-  if (/^select/i.test(q)) tips.push("• <strong>SELECT</strong> — jadvaldan ma'lumotlarni o'qib olish operatori.");
-  if (/where/i.test(q)) tips.push("• <strong>WHERE</strong> — ma'lumotlarni aniq shart asosida filtrlaydi (bazaga yuklamani kamaytiradi).");
-  if (/order by/i.test(q)) tips.push("• <strong>ORDER BY</strong> — natijani o'sish (ASC) yoki kamayish (DESC) tartibida saralaydi.");
-  if (/insert into/i.test(q)) tips.push("• <strong>INSERT INTO</strong> — jadvalga yangi qator qo'shadi.");
-  if (/update/i.test(q)) tips.push("• <strong>UPDATE</strong> — mavjud ma'lumotni o'zgartiradi (<code>WHERE</code> ishlatish juda muhim!).");
-  if (/delete/i.test(q)) tips.push("• <strong>DELETE</strong> — shartga mos qatorni o'chiradi.");
-  if (!q.endsWith(';')) tips.push("⚠️ <em>Tavsiya:</em> SQL so'rov oxiriga nuqta-vergul (<code>;</code>) qo'yish yaxshi odat.");
+  let analysis = ["<strong>🔍 Yozilgan kod tahlili:</strong>"];
+  if (/^select/i.test(q)) analysis.push("✅ <b>SELECT</b> — ma'lumotlarni o'qish so'rovi to'g'ri boshlangan.");
+  if (/where/i.test(q)) analysis.push("✅ <b>WHERE</b> — keraksiz qatorlarni filtrlab, TiDB/MySQL bazaga tushadigan yuklamani kamaytiradi.");
+  if (/order by/i.test(q)) analysis.push("✅ <b>ORDER BY</b> — natijani tartiblab chiqaradi.");
+  if (/update/i.test(q) && !/where/i.test(q)) analysis.push("⚠️ <b>Diqqat!</b> UPDATE so'rovida <code>WHERE</code> sharti yo'q — bu jadvaldagi hamma ma'lumotni o'zgartirib yuboradi!");
+  if (/delete/i.test(q) && !/where/i.test(q)) analysis.push("⚠️ <b>Diqqat!</b> DELETE so'rovida <code>WHERE</code> sharti yo'q!");
+  if (!q.endsWith(';')) analysis.push("💡 <b>Maslahat:</b> SQL buyruq oxiriga nuqta-vergul (<code>;</code>) qo'ying.");
 
-  out.innerHTML = `<strong>🔍 Kod tahlili:</strong><br><br>${tips.join('<br>') || "Buyruq tuzilishi to'g'ri ko'rinmoqda."}`;
+  appendChatMsg(analysis.join('<br>'), 'bot');
 }
 
-// Boshlang'ich yuklash
+// Ishga tushirish
 renderSchemas();
+renderManualRowForm();
 runSQL();
 </script>
 </body>
 </html>
 
+      
+
+   
+
+  
+        
+  
